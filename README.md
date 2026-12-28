@@ -1,6 +1,13 @@
-# ECOMM API with MongoDB
+# E-commerce REST API: ASP.NET Core 8, MongoDB and Angular 17
 
-This project implements an e-commerce platform API that uses MongoDB as the database and follows the Repository pattern. The `UserService` and `ProductService` are set up to manage user and product data respectively.
+A sample e-commerce application showing the repository pattern in an ASP.NET Core 8 Web API backed by MongoDB, with an Angular 17 front end for adding and listing products and users.
+
+```mermaid
+flowchart LR
+    A[Angular 17 client] -->|HTTP JSON| C[ASP.NET Core controllers]
+    C --> R[Services and repositories]
+    R --> M[(MongoDB)]
+```
 
 ## Table of Contents
 
@@ -126,4 +133,34 @@ Make sure you update your appsettings.json file with the correct MongoDB connect
 The MongoDbContext class is responsible for managing the connection to the MongoDB database.  
 
 ### Repository Pattern
-This project uses the Repository pattern to separate business logic from data access logic. 
+This project uses the Repository pattern to separate business logic from data access logic.
+
+## Run locally
+
+Set your connection string without committing it:
+
+```bash
+dotnet user-secrets init --project ECommAPI
+dotnet user-secrets set "ConnectionStrings:MongoDb" "your_mongodb_connection_string" --project ECommAPI
+dotnet run --project ECommAPI --launch-profile https
+```
+
+Swagger UI is at `/swagger` in Development. In a second terminal, start the client:
+
+```bash
+cd EComm-Frontend
+npm install
+npm start
+```
+
+The client calls `https://localhost:7271/` (set in `src/app/service/base/base.service.ts`).
+
+## Before production use
+
+This is a demo: it has no authentication and its CORS policy allows any origin.
+
+## About MagnusMinds
+
+Built by [MagnusMinds IT Solution](https://github.com/magnusminds), a software engineering company working with .NET, Azure, AI and cloud technologies.
+
+[.NET Core development services](https://www.magnusminds.net/dot-net-core-development-services-company) · [Angular development](https://www.magnusminds.net/angular-development) · [REST API development](https://www.magnusminds.net/rest-api-development-services-company) · [Contact us](https://www.magnusminds.net/contact-us)
