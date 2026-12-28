@@ -163,4 +163,4 @@ This is a demo: it has no authentication and its CORS policy allows any origin.
 
 Built by [MagnusMinds IT Solution](https://github.com/magnusminds), a software engineering company working with .NET, Azure, AI and cloud technologies.
 
-[.NET Core development services](https://www.magnusminds.net/dot-net-core-development-services-company) · [Angular development](https://www.magnusminds.net/angular-development) · [REST API development](https://www.magnusminds.net/rest-api-development-services-company) · [Contact us](https://www.magnusminds.net/contact-us)
+[.NET Core development services](https://www.magnusminds.net/dot-net-core-development-services-company) · [Angular development](https://www.magnusminds.net/angular-development) · [REST API development](https://www.magnusminds.net/rest-api-development-services-company) · [Case studies](https://www.magnusminds.net/case-studies) · [Contact us](https://www.magnusminds.net/contact-us)
